@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>TRANG WEB CÁ NHÂN</title>
+</head>
+<body>
+<!-- Banner đầu trang -->
+<table border="0" width="100%">
+<tr>
+<td background="https://i.imgur.com/Z6X7K8F.jpg" height="200" align="center">
+<font size="7" color="red">
+<b>Tổ 2</b>
+</font>
+</td>
+</tr>
+</table>
+<br>
+<!-- Giới thiệu bản thân + ảnh bên phải -->
+<h2>Giới thiệu</h2>
+<table border="1" width="100%">
+<tr>
+<td width="80%">
+Ho va Ten: Le Anh Thu
+lop 12a5
+Truong THPT So 1 Nguyen Hue
+</td>
+<td align="center">
+<img src="https://i.imgur.com/8CJzF97.jpg" width="200">
+<br>
+Ảnh đại diện của tôi
+</td>
+</tr>
+</table>
+<br>
+<!-- Sở thích -->
+<h2>Sở thích</h2>
+<table border="1" width="100%">
+<tr>
+<td>
+<ul>
+<li>Nấu ăn</li>
+<li>Chơi thể thao</li>
+</ul>
+</td>
+</tr>
+</table>
+<br>
+<!-- Điểm mạnh -->
+<h2>Điểm mạnh</h2>
+<table border="1" width="100%">
+<tr>
+<td>
+<ul>
+<li>Có tinh thần trách nhiệm</li>
+<li>Yêu thích nấu ăn</li>
+</ul>
+</td>
+</tr>
+</table>
+<br>
+<!-- Điểm yếu -->
+<h2>Điểm yếu</h2>
+
+<table border="1" width="100%">
+<tr>
+<td>
+
+<ul>
+<li>Dễ mất tập trung khi học lâu</li>
+<li>Cần cải thiện kỹ năng quản lý thời gian</li>
+</ul>
+
+</td>
+</tr>
+</table>
+<br>
+<!-- Ảnh tổ và lớp -->
+<h2>Ảnh tổ và lớp</h2>
+<table border="1" width="100%">
+<tr>
+<td align="center">
+<img src="https://i.imgur.com/example1.jpg" width="300">
+<br>
+Ảnh tổ của tôi
+</td>
+<td align="center">
+<img src="https://i.imgur.com/example2.jpg" width="300">
+<br>
+Ảnh lớp của tôi
+</td>
+</tr>
+</table>
+<br>
+<!-- Video lớp -->
+<h2>Video lớp</h2>
+<center>
+<video width="300" controls>
+<source src="video-lop.mp4" type="video/mp4">
+Trình duyệt không hỗ trợ video.
+</video>
+</center>
+<br>
+<!-- Liên hệ -->
+<h2>Liên hệ</h2>
+Email:anhthu23055@gmail.com
+<br>
+Số điện thoại:0853736284
+</br>
+<br>
+
+<!-- Bản quyền -->
+<table border="1" width="100%">
+<tr>
+<td align="center">
+<font size="3">
+© 2026 Le Anh Thu
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+- Lớp 12A5 - Trường THPT Số 1 Nguyễn Huệ
+</font>
+</td>
+</tr>
+</table>
+</body>
+</html>
+</body>
+</html>
